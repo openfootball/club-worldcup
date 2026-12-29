@@ -38,8 +38,8 @@ Refs: Ryuji Sato (JPN), Toru SAGARA (JPN), Hiroshi Yamauchi (JPN)
 ▪ 2nd Round
 Sat Dec 15 17:00 UTC+4 @ Hazza Bin Zayed Stadium, Al Ain, Att: 3997
   Kashima Antlers (JPN) v Guadalajara (MEX)  3-2
-     (Ryota NAGAKI 49', SERGINHO 69', Hiroki ABE 84', HUGO LEONARDO 90+4';
-      Angel ZALDIVAR 3')
+     (Ryota NAGAKI 49', SERGINHO 69', Hiroki ABE 84';
+      Angel ZALDIVAR 3', HUGO LEONARDO 90+4'(og))
 
 Kashima Antlers: KWOUN Suntae, Atsuto UCHIDA, Gen SHOJI, HUGO LEONARDO, Ryota NAGAKI,
       Shoma DOI, LEANDRO, Shuto YAMAMOTO, SERGINHO, Yasushi ENDO [c], JUNG Seunghyun
@@ -135,8 +135,8 @@ Refs: Gianluca ROCCHI (ITA), Elenito DI LIBERATORE (ITA), Mauro TONOLINI (ITA)
 ▪ Final
 Sat Dec 22 20:30 UTC+4 @ Zayed Sports City Stadium, Abu Dhabi, Att: 40696
   Real Madrid (ESP) v Al Ain (UAE)  4-1
-     (Luka MODRIC 14', Marcos LLORENTE 60', Sergio RAMOS 79';
-      Tsukasa SHIOTANI 86', YAHIA NADER 90+1')
+     (Luka MODRIC 14', Marcos LLORENTE 60', Sergio RAMOS 79', YAHIA NADER 90+1'(og);
+      Tsukasa SHIOTANI 86')
 
 Real Madrid: Dani CARVAJAL, Sergio RAMOS [c], Raphael VARANE, Toni KROOS, Karim BENZEMA,
       Luka MODRIC, Gareth BALE, MARCELO, Lucas VAZQUEZ, Marcos LLORENTE, Thibaut COURTOIS

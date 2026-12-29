@@ -24,8 +24,8 @@ Wed Dec 12
 ▪ 2nd Round
 Sat Dec 15
   17:00 UTC+4   Kashima Antlers (JPN)  3-2  Guadalajara (MEX)   @ Al Ain
-                  (Ryota NAGAKI 49', SERGINHO 69', Hiroki ABE 84', HUGO LEONARDO 90+4';
-                   Angel ZALDIVAR 3')
+                  (Ryota NAGAKI 49', SERGINHO 69', Hiroki ABE 84';
+                   Angel ZALDIVAR 3', HUGO LEONARDO 90+4'(og))
   20:30 UTC+4   ES Tunis (TUN)  0-3  Al Ain (UAE)   @ Al Ain
                   (MOHAMED AHMAD 2', HUSSEIN ELSHAHAT 16', BANDAR ALAHBABI 60')
 
@@ -53,5 +53,5 @@ Sat Dec 22
 ▪ Final
 Sat Dec 22
   20:30 UTC+4   Real Madrid (ESP)  4-1  Al Ain (UAE)   @ Abu Dhabi
-                  (Luka MODRIC 14', Marcos LLORENTE 60', Sergio RAMOS 79';
-                   Tsukasa SHIOTANI 86', YAHIA NADER 90+1')
+                  (Luka MODRIC 14', Marcos LLORENTE 60', Sergio RAMOS 79', YAHIA NADER 90+1'(og);
+                   Tsukasa SHIOTANI 86')
